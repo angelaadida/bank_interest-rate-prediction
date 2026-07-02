@@ -1,0 +1,24 @@
+Feature,Importance_Score
+Loan_to_Income_Ratio,0.13180968632979156
+loan_amnt,0.12804015781475178
+person_income,0.1243942151633956
+Income_per_Emp_Year,0.10744105337907792
+credit_score,0.10362816295138771
+Credit_History_per_Age,0.07487981694122871
+previous_loan_defaults_on_file_Yes,0.053714923982005766
+person_age,0.05360919741498651
+person_emp_exp,0.049648399214980515
+cb_person_cred_hist_length,0.037830240752916924
+person_home_ownership_RENT,0.031430092084839815
+person_gender_male,0.01739087239899478
+person_education_Bachelor,0.013725111972120759
+person_education_High School,0.012468633294939436
+loan_intent_EDUCATION,0.009992790432984731
+loan_intent_MEDICAL,0.009980392994684211
+loan_intent_PERSONAL,0.009200080489252423
+loan_intent_VENTURE,0.009105108706656533
+person_education_Master,0.008736596872452426
+loan_intent_HOMEIMPROVEMENT,0.006901876316521149
+person_home_ownership_OWN,0.0048854123034878265
+person_education_Doctorate,0.0009565667461982074
+person_home_ownership_OTHER,0.0002306114423447007

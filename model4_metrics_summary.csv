@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R²
+Linear Regression,2.2962,2.8327,0.0679
+Random Forest (default),2.2678,2.8077,0.0843
+Random Forest (Tuned),2.2639,2.7925,0.0942
